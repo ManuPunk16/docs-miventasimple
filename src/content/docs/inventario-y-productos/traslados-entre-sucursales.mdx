@@ -6,3 +6,50 @@ description: Envía stock de una sucursal o almacén a otro de forma controlada.
 ## Traslados e Intercambios de Mercancía
 
 Envía mercancía entre tus sucursales asegurando la trazabilidad y la aprobación de recepción en la sucursal de destino.
+
+## Flujo y Estados de un Traslado
+
+| Etapa / Estado | Sucursal de Origen | Sucursal de Destino | Impacto en Stock |
+| :--- | :--- | :--- | :--- |
+| **1. Envío (En tránsito)** | Registra la salida de mercancía | Pendiente de revisión | Se descuenta del stock disponible en origen |
+| **2. Aprobación de recepción** | Mantiene registro de envío | Confirma y aprueba la mercancía recibida | Se suma al stock disponible en destino |
+
+<script type="application/ld+json">
+{JSON.stringify({
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "Traslados entre Sucursales",
+      "description": "Envía stock de una sucursal o almacén a otro de forma controlada.",
+      "url": "https://docs.miventasimple.com/inventario-y-productos/traslados-entre-sucursales/",
+      "publisher": {
+        "@type": "Organization",
+        "name": "VentaSimple",
+        "url": "https://miventasimple.com/"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Cómo se controla la mercancía en un traslado entre sucursales?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El traslado asegura la trazabilidad desde la sucursal de origen y requiere la aprobación de recepción en la sucursal de destino antes de sumarse al stock disponible."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué impacto tiene en el stock cada etapa del traslado?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Al registrar el envío, el stock se descuenta de la sucursal de origen. Cuando la sucursal de destino confirma y aprueba la recepción, la mercancía se suma a su stock disponible."
+          }
+        }
+      ]
+    }
+  ]
+})}
+</script>

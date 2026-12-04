@@ -33,6 +33,40 @@ hero:
   }
 `}</script>
 
+{/* Marcado de Datos Estructurados JSON-LD (FAQPage) */}
+<script type="application/ld+json" is:inline>{`
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "¿Qué es el Centro de Ayuda de VentaSimple?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Es la documentación oficial de VentaSimple (https://docs.miventasimple.com), donde encontrarás guías paso a paso sobre primeros pasos, cobros en mostrador, control de inventario, fiados, cortes de caja y hardware compatible."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Cómo encuentro rápidamente una guía en el Centro de Ayuda?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Puedes usar el buscador central o presionar la tecla / (barra inclinada) en tu teclado para buscar cualquier tema, o navegar por las categorías del menú lateral."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Dónde ingreso a la aplicación principal de VentaSimple?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Para operar tu punto de venta e iniciar sesión en tu negocio, accede directamente a la aplicación principal en https://miventasimple.com/."
+        }
+      }
+    ]
+  }
+`}</script>
+
 {/* Botón de Acción Principal (Hero CTA) */}
 <div class="flex flex-col sm:flex-row items-center justify-center gap-4 my-8 px-4">
   <a 
