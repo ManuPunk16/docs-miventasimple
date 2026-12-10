@@ -17,6 +17,36 @@
       "source": "/punto-de-venta/fiados-ventas-credito-abonos/",
       "destination": "/guias/el-mostrador/deudas-fiados/",
       "permanent": true
+    },
+    {
+      "source": "/configuracion/sucursales",
+      "destination": "/inventario-y-productos/traslados-entre-sucursales/",
+      "permanent": true
+    },
+    {
+      "source": "/configuracion/sucursales/",
+      "destination": "/inventario-y-productos/traslados-entre-sucursales/",
+      "permanent": true
+    },
+    {
+      "source": "/configuracion/ajustes",
+      "destination": "/primeros-pasos/configuracion-cuenta-perfil/",
+      "permanent": true
+    },
+    {
+      "source": "/configuracion/ajustes/",
+      "destination": "/primeros-pasos/configuracion-cuenta-perfil/",
+      "permanent": true
+    },
+    {
+      "source": "/configuracion/auditoria",
+      "destination": "/inventario-y-productos/cortes-auditorias-inventario/",
+      "permanent": true
+    },
+    {
+      "source": "/configuracion/auditoria/",
+      "destination": "/inventario-y-productos/cortes-auditorias-inventario/",
+      "permanent": true
     }
   ]
 }
