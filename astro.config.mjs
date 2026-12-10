@@ -6,6 +6,7 @@ import sitemap from '@astrojs/sitemap';
 // https://astro.build/config
 export default defineConfig({
 	site: 'https://docs.miventasimple.com',
+	trailingSlash: 'always',
 	integrations: [
 		starlight({
 			title: 'VentaSimple Docs',
@@ -84,6 +85,7 @@ export default defineConfig({
 						{ label: 'Alta de Productos y Precios', slug: 'inventario-y-productos/alta-productos-variantes' },
 						{ label: 'Movimientos de Stock y Kardex', slug: 'inventario-y-productos/movimientos-stock-kardex' },
 						{ label: 'Recetas e Insumos', slug: 'inventario-y-productos/recetas-insumos' },
+						{ label: 'Traslados entre Sucursales', slug: 'inventario-y-productos/traslados-entre-sucursales' },
 						{ label: 'Auditorías y Conteos de Inventario', slug: 'inventario-y-productos/cortes-auditorias-inventario' },
 					],
 				},

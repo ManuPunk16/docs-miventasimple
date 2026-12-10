@@ -1,18 +1,30 @@
 ---
 title: Traslados entre Sucursales
-description: Envía stock de una sucursal o almacén a otro de forma controlada.
+description: Envía stock de una sucursal o almacén a otro de forma controlada con trazabilidad en Kardex y confirmación de recepción.
 ---
+
+> **Respuesta directa:** Un traslado entre sucursales mueve mercancía de una tienda o almacén de origen a uno de destino con trazabilidad completa en el Kardex. Al enviarse, las unidades se descuentan del stock disponible en origen y quedan en tránsito hasta que la sucursal de destino confirma la recepción, momento en el que se suman a su inventario.
 
 ## Traslados e Intercambios de Mercancía
 
-Envía mercancía entre tus sucursales asegurando la trazabilidad y la aprobación de recepción en la sucursal de destino.
+Envía mercancía entre tus sucursales asegurando la trazabilidad en el [Kardex de movimientos](/inventario-y-productos/movimientos-stock-kardex/) y la aprobación de recepción en la sucursal de destino.
 
-## Flujo y Estados de un Traslado
+## Tabla Técnica de Estados del Traslado
 
-| Etapa / Estado | Sucursal de Origen | Sucursal de Destino | Impacto en Stock |
-| :--- | :--- | :--- | :--- |
-| **1. Envío (En tránsito)** | Registra la salida de mercancía | Pendiente de revisión | Se descuenta del stock disponible en origen |
-| **2. Aprobación de recepción** | Mantiene registro de envío | Confirma y aprueba la mercancía recibida | Se suma al stock disponible en destino |
+| Estado del Traslado | Acción en Sucursal Origen | Acción en Sucursal Destino | Impacto en Kardex de Origen | Impacto en Kardex de Destino |
+| :--- | :--- | :--- | :--- | :--- |
+| **Borrador / Pendiente** | Prepara la lista de productos y cantidades a enviar | Aún no visible para recepción | Sin movimiento de stock | Sin movimiento de stock |
+| **En tránsito** | Registra y confirma la salida de mercancía | Visualiza el envío pendiente de revisión | Salida por traslado (descuenta stock disponible) | Sin entrada aún (mercancía en camino) |
+| **Recibido** | Mantiene el registro histórico del envío | Confirma y aprueba las cantidades recibidas | Mantiene el registro de salida | Entrada por traslado (suma al stock disponible) |
+| **Cancelado** | Anula el traslado antes de su recepción | El envío deja de estar pendiente | Reversión de salida (si ya estaba en tránsito) | Sin movimiento de stock |
+
+## Preguntas Frecuentes sobre Traslados
+
+### ¿Cómo se controla la mercancía en un traslado entre sucursales?
+El traslado asegura la trazabilidad desde la sucursal de origen y requiere la aprobación de recepción en la sucursal de destino antes de sumarse al stock disponible.
+
+### ¿Qué impacto tiene en el stock cada etapa del traslado?
+Al registrar el envío en estado **En tránsito**, el stock se descuenta de la sucursal de origen. Cuando la sucursal de destino confirma y aprueba la recepción (**Recibido**), la mercancía se suma a su stock disponible.
 
 <script type="application/ld+json">
 {JSON.stringify({
@@ -21,13 +33,36 @@ Envía mercancía entre tus sucursales asegurando la trazabilidad y la aprobaci�
     {
       "@type": "TechArticle",
       "headline": "Traslados entre Sucursales",
-      "description": "Envía stock de una sucursal o almacén a otro de forma controlada.",
+      "description": "Envía stock de una sucursal o almacén a otro de forma controlada con trazabilidad en Kardex y confirmación de recepción.",
       "url": "https://docs.miventasimple.com/inventario-y-productos/traslados-entre-sucursales/",
       "publisher": {
         "@type": "Organization",
         "name": "VentaSimple",
         "url": "https://miventasimple.com/"
       }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://docs.miventasimple.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Inventario y Catálogo",
+          "item": "https://docs.miventasimple.com/inventario-y-productos/alta-productos-variantes/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Traslados entre Sucursales",
+          "item": "https://docs.miventasimple.com/inventario-y-productos/traslados-entre-sucursales/"
+        }
+      ]
     },
     {
       "@type": "FAQPage",
@@ -45,7 +80,7 @@ Envía mercancía entre tus sucursales asegurando la trazabilidad y la aprobaci�
           "name": "¿Qué impacto tiene en el stock cada etapa del traslado?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Al registrar el envío, el stock se descuenta de la sucursal de origen. Cuando la sucursal de destino confirma y aprueba la recepción, la mercancía se suma a su stock disponible."
+            "text": "Al registrar el envío en estado En tránsito, el stock se descuenta de la sucursal de origen. Cuando la sucursal de destino confirma y aprueba la recepción (Recibido), la mercancía se suma a su stock disponible."
           }
         }
       ]
