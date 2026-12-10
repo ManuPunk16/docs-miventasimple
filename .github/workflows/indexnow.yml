@@ -1,0 +1,29 @@
+name: IndexNow Post-Deploy
+
+on:
+  push:
+    branches:
+      - main
+      - master
+
+jobs:
+  notify-indexnow:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Wait for Vercel deployment
+        run: sleep 75
+
+      - name: Install dependencies & build
+        run: npm ci && npm run build
+
+      - name: Notify IndexNow
+        run: npm run seo:indexnow
