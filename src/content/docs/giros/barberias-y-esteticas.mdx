@@ -7,6 +7,23 @@ sidebar:
 
 import { Tabs, TabItem, Steps, Aside, Badge } from '@astrojs/starlight/components';
 
+<script type="application/ld+json" set:html={JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "VentaSimple Punto de Venta para Barberías y Estéticas",
+  "description": "Sistema punto de venta móvil y offline-first para barberías, salones de belleza y estéticas: cobro rápido con chips de servicio, comisiones y propinas.",
+  "brand": {
+    "@type": "Brand",
+    "name": "VentaSimple"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "MXN",
+    "availability": "https://schema.org/InStock"
+  }
+})} />
+
 # Barberías, Salones de Belleza y Estéticas
 
 En el día a día de una barbería o salón de belleza, los estilistas y recepcionistas necesitan registrar servicios con las manos ocupadas o en lapsos breves entre cliente y cliente. **VentaSimple** elimina la complejidad de inventarios innecesarios para servicios intangibles y automatiza la división de ganancias entre el local y los colaboradores.
