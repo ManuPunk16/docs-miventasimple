@@ -334,13 +334,13 @@ La administracion del plan se gestiona desde `/configuracion/plan` y las mejoras
 
 | Plan | Precio Mensual | Precio Anual (2 meses gratis) | Limite Ventas | Limite Catalogo | Usuarios |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Gratis** | **$0 MXN** | - | 100 ventas/mes | 50 productos | 1 usuario |
-| **Basico** | **$79 MXN/mes** | **$790 MXN/ano** | Ilimitadas | 500 productos | 2 usuarios |
-| **Pro** | **$139 MXN/mes** | **$1,390 MXN/ano** | Ilimitadas | Ilimitados | 5 usuarios |
-| **Negocio** | **$199 MXN/mes** | **$1,990 MXN/ano** | Ilimitadas | Ilimitados | Ilimitados |
+| **Gratis** | **$0 MXN** | - | Ilimitadas | 100 productos | 1 usuario (hasta 5 clientes/fiados) |
+| **Basico** | **$79 MXN/mes** | **$790 MXN/ano** | Ilimitadas | 500 productos | 2 usuarios (fiados ilimitados) |
+| **Pro** | **$139 MXN/mes** | **$1,390 MXN/ano** | Ilimitadas | 5,000 productos | Mayor capacidad de usuarios/sucursales |
+| **Negocio** | **$199 MXN/mes** | **$1,990 MXN/ano** | Ilimitadas | Operacion completa | Controles avanzados |
 
 ### 8.1 Enfoque Fiscal para Negocios en Mexico (RESICO / SAT)
-VentaSimple genera comprobantes de venta digitales en formato PDF/WhatsApp con leyendas fiscales reglamentarias. Para negocios incorporados en el **Regimen Simplificado de Confianza (RESICO)** o personas fisicas con actividad empresarial, el sistema provee exportacion en formato CSV desde `/reportes/caja` para conciliar ingresos de caja con el portal del SAT.
+VentaSimple **no emite facturacion CFDI de forma nativa**. Genera notas de venta y tickets digitales por WhatsApp o impresos. Para negocios en **RESICO** o actividad empresarial, el sistema provee exportacion en formato CSV desde `/reportes/caja` para conciliar ingresos con su contador o el portal del SAT.
 
 ---
 

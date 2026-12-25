@@ -1,60 +1,49 @@
 ﻿---
-title: "Planes, Suscripción y Límites"
-description: "Conoce los planes vigentes de VentaSimple (Gratis, Básico, Pro y Negocio), la Prueba Pro de 14 días bajo demanda y la soberanía total de datos."
+title: "Planes y Límites Vigentes (v2.21.0)"
+description: "Precios oficiales en MXN y límites vigentes de VentaSimple (Gratis, Básico, Pro y Negocio): ventas ilimitadas en todos los planes, avisos preventivos y cómo empezar sin tarjeta."
 sidebar:
   order: 1
 ---
 
 import { Tabs, TabItem, Steps, Aside, Badge } from '@astrojs/starlight/components';
 
-# Planes, Suscripción y Límites
+# Planes y Límites Vigentes (`v2.21.0`)
 
-VentaSimple ofrece esquemas de suscripción accesibles en moneda nacional (**MXN**), sin plazos forzosos y diseñados para evolucionar al ritmo de tu negocio.
+VentaSimple ofrece esquemas de suscripción accesibles en moneda nacional (**MXN**), sin plazos forzosos y con **ventas ilimitadas en todos los planes**, incluido el Plan Gratis.
 
-Puedes consultar tu plan activo, verificar el consumo de tus límites mensuales y realizar mejoras desde la ruta oficial en la plataforma: **`/configuracion/plan`** (o para actualizar: **`/configuracion/plan/upgrade`**).
+Puedes consultar tu plan activo, verificar el consumo de tus límites y realizar mejoras desde **`/configuracion/plan`** (o para actualizar: **`/configuracion/plan/upgrade`**).
 
 ---
 
-## 1. Tabla Oficial de Planes Vigentes
+## 1. Tabla Oficial de Planes Vigentes (`v2.21.0`)
 
 | Característica / Límite | Plan Gratis | Plan Básico | Plan Pro | Plan Negocio |
 | :--- | :--- | :--- | :--- | :--- |
-| **Precio Mensual** | **$0 MXN** | **$79 MXN / mes** | **$139 MXN / mes** | **$199 MXN / mes** |
+| **Precio Mensual** | **$0 MXN / mes** | **$79 MXN / mes** | **$139 MXN / mes** | **$199 MXN / mes** |
 | **Precio Anual** | - | **$790 MXN / año** *(2 meses gratis)* | **$1,390 MXN / año** *(2 meses gratis)* | **$1,990 MXN / año** *(2 meses gratis)* |
-| **Ventas al mes** | Hasta 100 ventas/mes | Ilimitadas | Ilimitadas | Ilimitadas |
-| **Catálogo de Productos** | Hasta 50 productos | Hasta 500 productos | Ilimitados | Ilimitados |
-| **Clientes Registrados** | Hasta 20 clientes | Hasta 100 clientes | Ilimitados | Ilimitados |
-| **Cuentas de Usuarios** | 1 usuario | 2 usuarios | 5 usuarios | Ilimitados |
-| **Sucursales Físicas** | 1 sucursal | 1 sucursal | Hasta 2 sucursales | Hasta 5 sucursales |
-| **Módulos Especializados** | POS estándar | Fiados y Gastos | Agenda, Citas y Mesas | Multi-sucursal y Auditoría Pro |
+| **Ventas al mes** | **Ilimitadas** | **Ilimitadas** | **Ilimitadas** | **Ilimitadas** |
+| **Catálogo de Productos** | Hasta **100 productos** | Hasta **500 productos** | Hasta **5,000 productos** | Operación completa |
+| **Clientes y Fiados** | Hasta **5 clientes / fiados** | **Fiados ilimitados** + recordatorios por WhatsApp | Fiados ilimitados + recordatorios por WhatsApp | Fiados ilimitados + controles avanzados |
+| **Corte de Caja y Tickets** | Corte de caja con arqueo diario y tickets digitales por WhatsApp | Corte de caja con arqueo diario y tickets por WhatsApp | Corte de caja con arqueo diario y tickets por WhatsApp | Corte de caja con arqueo diario y auditoría completa |
+| **Usuarios y Sucursales** | 1 usuario / 1 sucursal | 2 usuarios / 1 sucursal | Mayor capacidad de usuarios y sucursales (hasta 5 usuarios / 2 sucursales) | Operación completa multi-sucursal y controles avanzados |
 | **Inteligencia y Reportes** | Métricas básicas | Reportes mensuales | ABC, Predictivo y Mermas | P&L Consolidado Multi-sucursal |
 
-:::tip[Garantía de Continuidad]
-Si alcanzas el límite de ventas de tu plan durante el mes en curso, tu información y catálogos nunca se bloquean. Podrás continuar operando y consultando tus datos; simplemente se solicitará actualizar a un plan superior para registrar nuevas ventas.
+:::tip[Avisos preventivos sin bloqueos repentinos]
+Cuando te acercas al límite de productos o clientes de tu plan actual, VentaSimple te muestra **avisos preventivos claros** antes de alcanzar el tope. Tus ventas nunca se detienen (son ilimitadas en todos los planes) y tus datos o catálogos existentes nunca se bloquean ni se eliminan; puedes seguir vendiendo y consultando tu información con normalidad.
+:::
+
+:::note[Sobre facturación electrónica (CFDI)]
+**VentaSimple no emite facturación CFDI de forma nativa.** La plataforma genera notas de venta y tickets digitales por WhatsApp o impresos. Si tributas en **RESICO** o requieres facturar al SAT, puedes exportar tus reportes de ventas y caja en formato CSV/Excel para conciliarlos con tu contador o emitir tus CFDI desde el portal del SAT o tu facturador externo.
 :::
 
 ---
 
-## 2. Prueba Pro de 14 Días Bajo Demanda (Canjeable)
+## 2. Cómo empezar gratis sin tarjeta y Prueba Pro de 14 días
 
-A diferencia de los esquemas tradicionales que activan periodos de prueba inmediatos al registrarse (consumiendo días valiosos mientras el comerciante apenas configura su catálogo inicial), en VentaSimple cada nuevo negocio nace en el **Plan Gratis** con su **Prueba Pro de 14 días disponible para canjear cuando el titular lo decida**:
-
-```mermaid
-flowchart LR
-    A["Registro Nuevo (Plan Gratis)"] --> B["Carga tu catálogo a tu propio ritmo"]
-    B --> C["Canje bajo demanda en /configuracion/plan"]
-    C --> D["14 días con todas las funciones Pro"]
-    D --> E{"Fin de los 14 días"}
-    E -- "Decide suscribirse" --> F["Mantiene Plan Pro activo"]
-    E -- "No se suscribe" --> G["Regreso automático a Plan Gratis (Soft Lock)"]
-    G --> H["Cero pérdida de productos, clientes o ventas"]
-```
-
-### Características del Trial Pro
-- **Sin tarjeta de crédito requerida:** Se activa en 1 solo clic desde `/configuracion/plan` sin solicitar datos bancarios previos.
-- **Canje único por comercio:** Disponible exclusivamente para usuarios con rol `Propietario` (`OWNER`) que se encuentren en el Plan Gratis y no hayan utilizado su beneficio antes.
-- **Desbloqueo integral instantáneo:** Otorga durante 14 días catálogo ilimitado, multi-sucursal, usuarios y cajeros adicionales, Centro de Inteligencia y Reportes (P&L, rotación ABC, auditoría de mermas), comisiones por empleado y herramientas de fidelización.
-- **Transición limpia al vencer (Soft Lock sin pérdida de datos):** Al expirar los 14 días, la cuenta regresa automáticamente al **Plan Gratis**. Todos los productos, clientes, ventas y configuraciones creadas durante el periodo de prueba se conservan intactos; únicamente se ajusta el registro de nuevas transacciones a los límites normales del plan gratuito.
+Empezar en VentaSimple no requiere tarjeta de crédito ni contratos:
+1. Crea tu cuenta en `miventasimple.com` y comienza de inmediato en el **Plan Gratis ($0 MXN/mes)** con hasta 100 productos, ventas ilimitadas, corte de caja con arqueo diario, hasta 5 clientes/fiados y tickets digitales por WhatsApp.
+2. Cuando quieras probar funciones avanzadas, puedes canjear tu **Prueba Pro de 14 días bajo demanda** desde `/configuracion/plan` en 1 clic y sin ingresar tarjeta.
+3. Al finalizar los 14 días, si decides no suscribirte, tu cuenta regresa automáticamente al Plan Gratis sin perder ningún producto, cliente ni venta registrada.
 
 ---
 

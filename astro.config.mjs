@@ -69,6 +69,7 @@ export default defineConfig({
 						{ label: 'Guía Rápida de Inicio', slug: 'primeros-pasos' },
 						{ label: 'Perfil y Soberanía de Datos', slug: 'primeros-pasos/configuracion-cuenta-perfil' },
 						{ label: 'Usuarios y Roles', slug: 'primeros-pasos/empleados-permisos' },
+						{ label: 'Confianza, Seguridad y Portabilidad', slug: 'primeros-pasos/confianza-seguridad-y-portabilidad' },
 						{ label: 'Novedades y Actualizaciones', slug: 'novedades' },
 					],
 				},
@@ -88,6 +89,7 @@ export default defineConfig({
 						{ label: 'Caja Chica y Cortes de Caja', slug: 'punto-de-venta/caja-chica-aperturas-cierres' },
 						{ label: 'Control de Fiados y Abonos FIFO', slug: 'guias/el-mostrador/deudas-fiados' },
 						{ label: 'Promociones y Descuentos', slug: 'punto-de-venta/promociones-descuentos' },
+						{ label: 'Catálogo Público y Central de Pedidos', slug: 'guias/delivery-y-central-de-pedidos' },
 					],
 				},
 				{

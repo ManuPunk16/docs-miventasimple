@@ -1,0 +1,75 @@
+---
+title: "Catálogo Público y Central de Pedidos"
+description: "Configura Pedidos a Domicilio y Recoger con 0% comisión en /configuracion/delivery y opera la Central de Pedidos (/pedidos) con descuento automático de inventario."
+sidebar:
+  order: 5
+---
+
+> **Respuesta directa:** VentaSimple te permite recibir pedidos a domicilio y para recoger desde tu catálogo público con **0% de comisión por venta**. Desde `/configuracion/delivery` defines tarifas y reglas de envío, y desde la **Central de Pedidos (`/pedidos`)** gestionas cada orden hasta su entrega con descuento automático e idempotente de inventario y registro en ventas y Kardex.
+
+## 1. Configurar Pedidos a Domicilio y Recoger (`/configuracion/delivery`)
+
+Desde el panel de configuración en **`/configuracion/delivery`** puedes activar y personalizar cómo recibes pedidos de tus clientes sin intermediarios ni comisiones:
+
+- **0% comisión:** Todo el ingreso de tus pedidos entra directo a tu negocio, sin porcentajes retenidos por plataforma.
+- **Envío fijo:** Define una tarifa fija de entrega a domicilio para tus pedidos.
+- **Envío gratis desde monto mínimo:** Configura un umbral de compra a partir del cual el envío se vuelve gratuito automáticamente.
+- **Pedido mínimo:** Establece el monto mínimo requerido para aceptar órdenes a domicilio.
+- **Pausa manual:** Activa o pausa la recepción de pedidos en cualquier momento (por ejemplo, en horas pico o cierre temporal) sin desconfigurar tu catálogo.
+
+---
+
+## 2. Operar la Central de Pedidos (`/pedidos`)
+
+Todas las órdenes entrantes se concentran en **`/pedidos`**, donde puedes dar seguimiento paso a paso al ciclo de vida de cada pedido:
+
+### Estados del Pedido
+
+| Estado | Qué significa | Acción operativa |
+| :--- | :--- | :--- |
+| **`nuevo`** | Pedido recién recibido desde el catálogo público | Revisar productos, dirección/recolección y aceptar la orden |
+| **`preparando`** | El negocio está armando o preparando el pedido | Empacar artículos y verificar existencias |
+| **`en_camino`** | El pedido salió con el repartidor | Asignar repartidor y compartir ruta/detalle por WhatsApp |
+| **`entregado`** | Pedido completado y entregado al cliente | Ejecuta el descuento automático e idempotente de inventario y registra la venta y el movimiento en Kardex |
+| **`cancelado`** | Pedido anulado antes de completarse | Cierra la orden sin descontar stock |
+
+### Asignación de Repartidor por WhatsApp
+Al cambiar un pedido a **`en_camino`**, puedes asignar un repartidor y generar un **mensaje listo para WhatsApp** con el resumen del pedido, dirección de entrega y total a cobrar, evitando errores de captura manual.
+
+### Descuento Automático e Idempotente de Inventario y Kardex
+Cuando marcas un pedido como **`entregado`**:
+1. VentaSimple registra automáticamente la venta en el historial del negocio.
+2. Descuenta las unidades vendidas del inventario y asienta la salida en el [Kardex de movimientos](/inventario-y-productos/movimientos-stock-kardex/).
+3. El proceso es **idempotente**: incluso si la conexión falla o se intenta confirmar dos veces, el sistema garantiza que el inventario y la venta no se dupliquen.
+
+<script type="application/ld+json" is:inline>{`
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "Catálogo Público, Pedidos a Domicilio y Central de Pedidos (/pedidos)",
+      "description": "Guía para configurar Pedidos a Domicilio y Recoger con 0% comisión en /configuracion/delivery y operar la Central de Pedidos (/pedidos).",
+      "url": "https://docs.miventasimple.com/guias/delivery-y-central-de-pedidos/",
+      "inLanguage": "es-MX"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://docs.miventasimple.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Catálogo Público y Central de Pedidos",
+          "item": "https://docs.miventasimple.com/guias/delivery-y-central-de-pedidos/"
+        }
+      ]
+    }
+  ]
+}
+`}</script>
